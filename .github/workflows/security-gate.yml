@@ -19,4 +19,4 @@ jobs:
       - name: Install the scanner
         run: pip install pip-audit
       - name: Scan dependencies (fails the build on any known vulnerability)
-        run: pip-audit -r requirements.txt
+        run: pip-audit -r requirements.txt --aliases
